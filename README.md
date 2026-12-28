@@ -10,7 +10,7 @@ TypeScript · React · Node.js / Bun · Ruby on Rails · Python · PostgreSQL ·
 |---|---|
 | [catiche-monorepo](https://github.com/VictorNain26/catiche-monorepo) | Aide aux devoirs pour collégiens avec un tuteur IA qui aide l'élève sans faire l'exercice à sa place. Bun, Hono, PostgreSQL, React, Mistral. Pré-lancement, sans utilisateurs. |
 | [fabrique-cours-agents](https://github.com/VictorNain26/fabrique-cours-agents) | Cours en terminal dont chaque atelier ajoute un module à un agent qui tourne : garde-fous, validation humaine, serveur MCP, repli entre fournisseurs, budget par requête, non-régression en CI. Python, LangGraph. |
-| [aubesonore](https://github.com/VictorNain26/aubesonore) | Webradio diffusée 24 h/24 ([aubesonore.fr](https://aubesonore.fr/)), construite seul. Chaque semaine, un pipeline Python choisit les titres diffusés d'après un modèle entraîné sur mes votes. Site React, Bun, PostgreSQL. |
+| Musilogy | Encyclopédie pour passer d'un artiste à ses voisins : même son, même public, filiation. Données MusicBrainz, Discogs, ListenBrainz et Wikidata. Python, DuckDB, SQL, React. Pas encore en ligne. |
 | [portfolio_site](https://github.com/VictorNain26/portfolio_site) | [victorlenain.fr](https://www.victorlenain.fr/) : site Astro avec un assistant IA qui ne répond que sur moi et mon code, traces Langfuse et évaluation en CI. |
 | [tomai-curriculum](https://github.com/VictorNain26/tomai-curriculum) | Index RAG des programmes du collège, mesuré sur 189 questions (rappel@5 de 0,81 à 0,89), puis retiré sans avoir servi. |
 | [trip-brief-agent](https://github.com/VictorNain26/trip-brief-agent) | Prototype d'agent (Next.js, AI SDK, Claude) qui aide un voyageur indécis à choisir et transforme la conversation en brief de voyage structuré. |
